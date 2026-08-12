@@ -23,3 +23,7 @@ outputs/
 .streamlit/secrets.toml
 
 .Rhistory
+
+data/processed.zip
+reports/.Rhistory
+reports/figures.zip
