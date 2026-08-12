@@ -1,0 +1,16 @@
+{
+  "experiment": "baseline_no_augmentation",
+  "architecture": "baseline",
+  "best_validation_epoch": 4,
+  "best_validation_macro_f1": 0.40426817242467317,
+  "training_duration_seconds": 779.8371569998562,
+  "evaluation_duration_seconds": 13.404674800112844,
+  "test_metrics": {
+    "accuracy": 0.4729770992366412,
+    "balanced_accuracy": 0.480456897844788,
+    "macro_precision": 0.4011316374371136,
+    "macro_recall": 0.480456897844788,
+    "macro_f1": 0.401878100564845,
+    "weighted_f1": 0.46266388344058323
+  }
+}

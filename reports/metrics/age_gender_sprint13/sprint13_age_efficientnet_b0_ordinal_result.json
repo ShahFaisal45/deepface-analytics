@@ -1,0 +1,61 @@
+{
+  "experiment": "sprint13_age_efficientnet_b0_ordinal",
+  "config": {
+    "experiment_name": "sprint13_age_efficientnet_b0_ordinal",
+    "task": "age",
+    "architecture": "efficientnet_b0",
+    "age_mode": "ordinal",
+    "dataset_config": "configs\\utkface.yaml",
+    "checkpoint_directory": "models\\checkpoints\\age_gender_sprint13",
+    "metrics_directory": "reports\\metrics\\age_gender_sprint13",
+    "figures_directory": "reports\\figures\\age_gender_sprint13",
+    "seed": 42,
+    "image_size": 96,
+    "batch_size": 48,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "frozen_epochs": 1,
+    "fine_tune_epochs": 1,
+    "patience": 2,
+    "balanced_age_sampling": true,
+    "robust_augmentation": true
+  },
+  "training_duration_seconds": 1550.4566083997488,
+  "best_validation_epoch": 2,
+  "best_validation_metric": 9.959345211020054,
+  "calibration": {},
+  "test_metrics": {
+    "mae": 9.780919075012207,
+    "rmse": 13.021152600252503,
+    "r2": 0.5703293085098267
+  },
+  "test_subgroups": {
+    "children_0_12": {
+      "samples": 515,
+      "mae": 7.492051601409912,
+      "rmse": 10.841163700604321,
+      "r2": -8.716981887817383
+    },
+    "teenagers_13_19": {
+      "samples": 167,
+      "mae": 8.872612953186035,
+      "rmse": 12.348007201988164,
+      "r2": -50.03487014770508
+    },
+    "adults_20_plus": {
+      "samples": 2816,
+      "mae": 10.253381729125977,
+      "rmse": 13.419265084759264,
+      "r2": 0.34975212812423706
+    }
+  },
+  "synthetic_eye_occlusion_test_metrics": {
+    "mae": 11.032766342163086,
+    "rmse": 14.646600926534862,
+    "r2": 0.4563610553741455
+  },
+  "synthetic_occlusion_note": "Auxiliary deterministic robustness view; not a naturally labelled sunglasses subset and not used for selection.",
+  "checkpoint": "models\\checkpoints\\age_gender_sprint13\\sprint13_age_efficientnet_b0_ordinal_best.pt"
+}

@@ -1,0 +1,62 @@
+{
+  "experiment": "resnet18_transfer",
+  "config": {
+    "experiment_name": "resnet18_transfer",
+    "architecture": "resnet18",
+    "processed_directory": "data\\processed\\fer2013",
+    "checkpoint_directory": "models\\checkpoints\\emotion",
+    "metrics_directory": "reports\\metrics\\emotion",
+    "figures_directory": "reports\\figures\\emotion",
+    "seed": 42,
+    "image_size": 96,
+    "channels": 3,
+    "augmentation": true,
+    "batch_size": 64,
+    "num_workers": 0,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 0,
+    "frozen_epochs": 1,
+    "fine_tune_epochs": 1,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 1755.4412468997762,
+  "best_epoch": 2,
+  "best_validation_macro_f1": 0.40811334788165743,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "frozen_head",
+      "train": {
+        "loss": 1.9590706549136836,
+        "accuracy": 0.25107109268870387,
+        "macro_f1": 0.22457388329895528
+      },
+      "validation": {
+        "loss": 1.8498648405075073,
+        "accuracy": 0.33786642490178304,
+        "macro_f1": 0.25821772617605554
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "fine_tune_layer4",
+      "train": {
+        "loss": 1.6717611745099448,
+        "accuracy": 0.3740290501236546,
+        "macro_f1": 0.33281561808870824
+      },
+      "validation": {
+        "loss": 1.4832673531312208,
+        "accuracy": 0.4741613780598368,
+        "macro_f1": 0.40811334788165743
+      },
+      "learning_rate": 0.0001
+    }
+  ]
+}

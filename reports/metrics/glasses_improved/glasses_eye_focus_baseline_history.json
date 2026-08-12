@@ -1,0 +1,162 @@
+{
+  "config": {
+    "experiment_name": "glasses_eye_focus_baseline",
+    "architecture": "baseline",
+    "dataset_config": "configs\\celeba_glasses_eye_focus.yaml",
+    "checkpoint_directory": "models\\checkpoints\\glasses_improved",
+    "metrics_directory": "reports\\metrics\\glasses_improved",
+    "figures_directory": "reports\\figures\\glasses_improved",
+    "seed": 42,
+    "image_size": 64,
+    "batch_size": 128,
+    "dropout": 0.35,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 8,
+    "frozen_epochs": 0,
+    "fine_tune_epochs": 0,
+    "patience": 3
+  },
+  "duration_seconds": 3005.1166925998405,
+  "best_epoch": 8,
+  "best_validation_f1": 0.6666666666666666,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.6704063898400415,
+        "accuracy": 0.5923,
+        "f1": 0.5884727970122136
+      },
+      "validation": {
+        "loss": 0.7013920599414456,
+        "accuracy": 0.5599072533897878,
+        "f1": 0.20213835328520516,
+        "selected_threshold": 0.705,
+        "selected_threshold_f1": 0.3081591368846932
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.6004632801949223,
+        "accuracy": 0.6804,
+        "f1": 0.6786001609010458
+      },
+      "validation": {
+        "loss": 0.5977909195807672,
+        "accuracy": 0.685115177176269,
+        "f1": 0.2531978481769277,
+        "selected_threshold": 0.725,
+        "selected_threshold_f1": 0.3731624575951753
+      },
+      "learning_rate": 0.0009619397662556434
+    },
+    {
+      "epoch": 3,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.5458231375941748,
+        "accuracy": 0.7331,
+        "f1": 0.7332333833083459
+      },
+      "validation": {
+        "loss": 0.27146387917380177,
+        "accuracy": 0.9196532083270326,
+        "f1": 0.4303073624017155,
+        "selected_threshold": 0.4649999999999999,
+        "selected_threshold_f1": 0.43904
+      },
+      "learning_rate": 0.0008535533905932738
+    },
+    {
+      "epoch": 4,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.47991754246663443,
+        "accuracy": 0.7759,
+        "f1": 0.7745246000603683
+      },
+      "validation": {
+        "loss": 0.5371515260588738,
+        "accuracy": 0.7348152628660719,
+        "f1": 0.32766773162939294,
+        "selected_threshold": 0.825,
+        "selected_threshold_f1": 0.58195211786372
+      },
+      "learning_rate": 0.0006913417161825451
+    },
+    {
+      "epoch": 5,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.431426725055598,
+        "accuracy": 0.8125,
+        "f1": 0.8118792013645029
+      },
+      "validation": {
+        "loss": 0.3598270685442032,
+        "accuracy": 0.8536720600836736,
+        "f1": 0.4511249763660427,
+        "selected_threshold": 0.7599999999999999,
+        "selected_threshold_f1": 0.5845094664371773
+      },
+      "learning_rate": 0.0005000000000000001
+    },
+    {
+      "epoch": 6,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.39192149759847905,
+        "accuracy": 0.8285,
+        "f1": 0.828242363545318
+      },
+      "validation": {
+        "loss": 0.30698707324843255,
+        "accuracy": 0.8846212006653561,
+        "f1": 0.5124600638977636,
+        "selected_threshold": 0.7599999999999999,
+        "selected_threshold_f1": 0.6480938416422287
+      },
+      "learning_rate": 0.0003086582838174552
+    },
+    {
+      "epoch": 7,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.3670711143861843,
+        "accuracy": 0.8451,
+        "f1": 0.8443997990959317
+      },
+      "validation": {
+        "loss": 0.21973600041481756,
+        "accuracy": 0.9273148848228238,
+        "f1": 0.6049315068493151,
+        "selected_threshold": 0.6699999999999999,
+        "selected_threshold_f1": 0.6640058055152395
+      },
+      "learning_rate": 0.0001464466094067263
+    },
+    {
+      "epoch": 8,
+      "stage": "full_network",
+      "train": {
+        "loss": 0.3658639611322669,
+        "accuracy": 0.8443,
+        "f1": 0.8432813286361349
+      },
+      "validation": {
+        "loss": 0.225806287315584,
+        "accuracy": 0.9205605121225868,
+        "f1": 0.587650444793302,
+        "selected_threshold": 0.6849999999999999,
+        "selected_threshold_f1": 0.6666666666666666
+      },
+      "learning_rate": 3.8060233744356646e-05
+    }
+  ]
+}

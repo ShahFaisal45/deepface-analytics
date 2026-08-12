@@ -1,0 +1,94 @@
+{
+  "config": {
+    "experiment_name": "glasses_resnet18_subset",
+    "architecture": "resnet18",
+    "dataset_config": "configs\\celeba_glasses.yaml",
+    "checkpoint_directory": "models\\checkpoints\\glasses",
+    "metrics_directory": "reports\\metrics\\glasses",
+    "figures_directory": "reports\\figures\\glasses",
+    "seed": 42,
+    "image_size": 64,
+    "batch_size": 128,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 0,
+    "frozen_epochs": 2,
+    "fine_tune_epochs": 2,
+    "patience": 2
+  },
+  "duration_seconds": 38167.35614909977,
+  "best_epoch": 4,
+  "best_validation_f1": 0.3754163890739507,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "frozen_backbone",
+      "train": {
+        "loss": 0.7302605019340033,
+        "accuracy": 0.5863,
+        "f1": 0.5906797269219353
+      },
+      "validation": {
+        "loss": 0.7871221284712514,
+        "accuracy": 0.5149453097434347,
+        "f1": 0.19249811194092473,
+        "selected_threshold": 0.7499999999999999,
+        "selected_threshold_f1": 0.255338904363974
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "frozen_backbone",
+      "train": {
+        "loss": 0.6315761532964586,
+        "accuracy": 0.6502,
+        "f1": 0.6506890353505093
+      },
+      "validation": {
+        "loss": 0.6038269321764669,
+        "accuracy": 0.6774030949140581,
+        "f1": 0.23499880468563233,
+        "selected_threshold": 0.6849999999999999,
+        "selected_threshold_f1": 0.27845303867403315
+      },
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 3,
+      "stage": "layer4_fine_tune",
+      "train": {
+        "loss": 0.4979062038886396,
+        "accuracy": 0.7518,
+        "f1": 0.7546946036766159
+      },
+      "validation": {
+        "loss": 0.46473118893561827,
+        "accuracy": 0.7733756741771258,
+        "f1": 0.339212228101117,
+        "selected_threshold": 0.8699999999999999,
+        "selected_threshold_f1": 0.4687270051508462
+      },
+      "learning_rate": 0.0001
+    },
+    {
+      "epoch": 4,
+      "stage": "layer4_fine_tune",
+      "train": {
+        "loss": 0.39512799548197397,
+        "accuracy": 0.8204,
+        "f1": 0.8241629136479343
+      },
+      "validation": {
+        "loss": 0.3959061692799291,
+        "accuracy": 0.8109783759262059,
+        "f1": 0.3754163890739507,
+        "selected_threshold": 0.8699999999999999,
+        "selected_threshold_f1": 0.5153609831029186
+      },
+      "learning_rate": 5e-05
+    }
+  ]
+}

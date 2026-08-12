@@ -1,0 +1,16 @@
+{
+  "experiment": "resnet18_transfer",
+  "architecture": "resnet18",
+  "best_validation_epoch": 2,
+  "best_validation_macro_f1": 0.40811334788165743,
+  "training_duration_seconds": 1755.4412468997762,
+  "evaluation_duration_seconds": 66.56721509993076,
+  "test_metrics": {
+    "accuracy": 0.48,
+    "balanced_accuracy": 0.437398074143265,
+    "macro_precision": 0.3992155542356392,
+    "macro_recall": 0.437398074143265,
+    "macro_f1": 0.40502209739793454,
+    "weighted_f1": 0.46480793396867365
+  }
+}

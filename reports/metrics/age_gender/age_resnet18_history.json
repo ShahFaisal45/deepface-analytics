@@ -1,0 +1,55 @@
+{
+  "config": {
+    "experiment_name": "age_resnet18",
+    "task": "age",
+    "architecture": "resnet18",
+    "dataset_config": "configs\\utkface.yaml",
+    "checkpoint_directory": "models\\checkpoints\\age_gender",
+    "metrics_directory": "reports\\metrics\\age_gender",
+    "figures_directory": "reports\\figures\\age_gender",
+    "seed": 42,
+    "image_size": 96,
+    "batch_size": 64,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 0,
+    "frozen_epochs": 1,
+    "fine_tune_epochs": 1,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 1244.2121401997283,
+  "best_epoch": 2,
+  "best_validation_score": -7.87819605957979,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "frozen_head",
+      "train": {
+        "loss": 12.946000544230143,
+        "mae": 15.259508774479826
+      },
+      "validation": {
+        "loss": 10.036976406790993,
+        "mae": 12.215529922761336
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "fine_tune_layer4",
+      "train": {
+        "loss": 7.995894402148677,
+        "mae": 10.161452287197463
+      },
+      "validation": {
+        "loss": 5.867358482967724,
+        "mae": 7.87819605957979
+      },
+      "learning_rate": 0.0001
+    }
+  ]
+}

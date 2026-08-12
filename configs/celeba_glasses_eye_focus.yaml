@@ -1,0 +1,29 @@
+archive_directory: data/raw
+extraction_directory: data/raw/celeba
+processed_directory: data/processed/glasses
+figures_directory: reports/figures/glasses_improved
+summary_path: reports/celeba_glasses_dataset_summary.md
+seed: 42
+image_size: 64
+training_positive_limit: 5000
+training_negative_ratio: 1.0
+upper_face_fraction: 0.72
+normalization:
+  mean: [0.485, 0.456, 0.406]
+  standard_deviation: [0.229, 0.224, 0.225]
+augmentation:
+  enabled: true
+  horizontal_flip_probability: 0.5
+  rotation_degrees: 8
+  translation_fraction: 0.06
+  scale_minimum: 0.92
+  scale_maximum: 1.08
+  brightness: 0.18
+  contrast: 0.25
+  gaussian_blur_probability: 0.20
+  random_erasing_probability: 0.15
+dataloader:
+  batch_size: 128
+  num_workers: 0
+  pin_memory: false
+  persistent_workers: false

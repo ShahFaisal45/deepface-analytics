@@ -1,0 +1,59 @@
+{
+  "config": {
+    "experiment_name": "gender_baseline",
+    "task": "gender",
+    "architecture": "baseline",
+    "dataset_config": "configs\\utkface.yaml",
+    "checkpoint_directory": "models\\checkpoints\\age_gender",
+    "metrics_directory": "reports\\metrics\\age_gender",
+    "figures_directory": "reports\\figures\\age_gender",
+    "seed": 42,
+    "image_size": 64,
+    "batch_size": 128,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 2,
+    "frozen_epochs": 0,
+    "fine_tune_epochs": 0,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 738.6705286996439,
+  "best_epoch": 2,
+  "best_validation_score": 0.774949083503055,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "full",
+      "train": {
+        "loss": 0.607937554595992,
+        "accuracy": 0.6627244316440959,
+        "f1": 0.6461360421756461
+      },
+      "validation": {
+        "loss": 0.5555157427276883,
+        "accuracy": 0.7148984844152131,
+        "f1": 0.6918083462132921
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "full",
+      "train": {
+        "loss": 0.5147559973411262,
+        "accuracy": 0.744469636619891,
+        "f1": 0.7314874436574372
+      },
+      "validation": {
+        "loss": 0.5098446735313961,
+        "accuracy": 0.7472118959107806,
+        "f1": 0.774949083503055
+      },
+      "learning_rate": 0.0005
+    }
+  ]
+}

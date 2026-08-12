@@ -1,0 +1,59 @@
+{
+  "input_image": "data\\raw\\celeba\\img_align_celeba\\img_align_celeba\\000001.jpg",
+  "device": "cpu",
+  "face_count": 1,
+  "predictions": [
+    {
+      "face_number": 1,
+      "bounding_box": [
+        53,
+        59,
+        149,
+        187
+      ],
+      "detection_confidence": 0.9999334812164307,
+      "emotion": {
+        "label": "Neutral",
+        "confidence": 0.4013839662075043,
+        "uncertain": true,
+        "probabilities": {
+          "Angry": 0.028789328411221504,
+          "Disgust": 0.00015364358841907233,
+          "Fear": 0.0850481316447258,
+          "Happy": 0.20829197764396667,
+          "Sad": 0.27406084537506104,
+          "Surprise": 0.002272040583193302,
+          "Neutral": 0.4013839662075043
+        }
+      },
+      "estimated_age": 19.38031578063965,
+      "gender_class": {
+        "label": "Female (dataset label 1)",
+        "confidence": 0.9835895299911499,
+        "uncertain": false,
+        "probabilities": {
+          "Male (dataset label 0)": 0.01641051284968853,
+          "Female (dataset label 1)": 0.9835895299911499
+        }
+      },
+      "mask": {
+        "label": "No Mask",
+        "confidence": 0.9516574144363403,
+        "uncertain": false,
+        "probabilities": {
+          "No Mask": 0.9516574144363403,
+          "Mask": 0.048342619091272354
+        }
+      },
+      "glasses": {
+        "label": "No Glasses",
+        "confidence": 0.9981377258663997,
+        "uncertain": false,
+        "probabilities": {
+          "No Glasses": 0.9981377124786377,
+          "Glasses": 0.0018622741336002946
+        }
+      }
+    }
+  ]
+}

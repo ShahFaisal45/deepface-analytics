@@ -1,0 +1,13 @@
+{
+  "experiment": "age_resnet18",
+  "task": "age",
+  "architecture": "resnet18",
+  "training_duration_seconds": 1244.2121401997283,
+  "best_validation_epoch": 2,
+  "best_validation_metric": 7.87819605957979,
+  "test_metrics": {
+    "mae": 7.981426569546693,
+    "rmse": 11.077491719232112,
+    "r2": 0.6890291329835665
+  }
+}

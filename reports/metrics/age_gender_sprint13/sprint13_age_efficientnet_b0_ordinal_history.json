@@ -1,0 +1,30 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "frozen_head",
+      "train": {
+        "loss": 0.2943639346781899,
+        "mae": 15.622888660100726
+      },
+      "validation": {
+        "loss": 0.25456596349608407,
+        "mae": 11.653543123763937
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "fine_tune_final_block",
+      "train": {
+        "loss": 0.23359638470060684,
+        "mae": 12.405735102944007
+      },
+      "validation": {
+        "loss": 0.20739768108684722,
+        "mae": 9.959345211020054
+      },
+      "learning_rate": 0.0001
+    }
+  ]
+}

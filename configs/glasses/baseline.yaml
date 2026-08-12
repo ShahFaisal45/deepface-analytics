@@ -1,0 +1,18 @@
+experiment_name: glasses_baseline_subset
+architecture: baseline
+dataset_config: configs/celeba_glasses.yaml
+checkpoint_directory: models/checkpoints/glasses
+metrics_directory: reports/metrics/glasses
+figures_directory: reports/figures/glasses
+seed: 42
+image_size: 48
+batch_size: 128
+dropout: 0.30
+learning_rate: 0.001
+fine_tune_learning_rate: 0.0001
+weight_decay: 0.0001
+epochs: 5
+frozen_epochs: 0
+fine_tune_epochs: 0
+patience: 2
+

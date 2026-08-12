@@ -1,0 +1,8 @@
+model,task,architecture,mode,validation_metric,test_mae,test_rmse,test_r2,test_accuracy,test_f1,test_roc_auc,children_metric,adults_metric,integrated
+existing_age_resnet18,age,resnet18,direct,7.8782,7.9814,11.0775,0.6890,,,,,,true
+sprint13_age_resnet18_direct,age,resnet18,direct,9.9414,10.2292,13.7051,0.5240,,,,3.7342,11.5932,false
+sprint13_age_resnet18_ordinal,age,resnet18,ordinal,8.8970,9.2205,12.4053,0.6100,,,,4.1296,10.1936,false
+sprint13_age_efficientnet_b0_ordinal,age,efficientnet_b0,ordinal,9.9593,9.7809,13.0212,0.5703,,,,7.4921,10.2534,false
+existing_gender_resnet18,gender,resnet18,direct,0.8693,,,,0.8691,0.8641,0.9471,,,true
+sprint13_gender_resnet18,gender,resnet18,direct,0.8456,,,,0.8539,0.8369,0.9355,0.6699,0.8853,false
+sprint13_gender_efficientnet_b0,gender,efficientnet_b0,direct,0.7913,,,,0.7876,0.7837,0.8723,0.6641,0.8097,false

@@ -1,0 +1,13 @@
+{
+  "experiment": "age_baseline",
+  "task": "age",
+  "architecture": "baseline",
+  "training_duration_seconds": 755.9779607998207,
+  "best_validation_epoch": 2,
+  "best_validation_metric": 11.806355705866652,
+  "test_metrics": {
+    "mae": 11.719595332224754,
+    "rmse": 15.720321017934479,
+    "r2": 0.3737328138084556
+  }
+}

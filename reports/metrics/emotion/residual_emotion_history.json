@@ -1,0 +1,62 @@
+{
+  "experiment": "residual_emotion",
+  "config": {
+    "experiment_name": "residual_emotion",
+    "architecture": "residual",
+    "processed_directory": "data\\processed\\fer2013",
+    "checkpoint_directory": "models\\checkpoints\\emotion",
+    "metrics_directory": "reports\\metrics\\emotion",
+    "figures_directory": "reports\\figures\\emotion",
+    "seed": 42,
+    "image_size": 48,
+    "channels": 1,
+    "augmentation": true,
+    "batch_size": 128,
+    "num_workers": 0,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 2,
+    "frozen_epochs": 0,
+    "fine_tune_epochs": 0,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 2200.3543736999854,
+  "best_epoch": 2,
+  "best_validation_macro_f1": 0.22100034566892232,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "full",
+      "train": {
+        "loss": 1.9630084143744575,
+        "accuracy": 0.1824863283290954,
+        "macro_f1": 0.1658604074474159
+      },
+      "validation": {
+        "loss": 1.9461479691358714,
+        "accuracy": 0.20580235720761558,
+        "macro_f1": 0.13625266099323094
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "full",
+      "train": {
+        "loss": 1.8700097799301147,
+        "accuracy": 0.24406980389424918,
+        "macro_f1": 0.21403621932421518
+      },
+      "validation": {
+        "loss": 1.8512973418602576,
+        "accuracy": 0.24901783016016923,
+        "macro_f1": 0.22100034566892232
+      },
+      "learning_rate": 0.0005
+    }
+  ]
+}

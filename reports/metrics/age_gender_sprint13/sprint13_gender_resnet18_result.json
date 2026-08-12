@@ -1,0 +1,64 @@
+{
+  "experiment": "sprint13_gender_resnet18",
+  "config": {
+    "experiment_name": "sprint13_gender_resnet18",
+    "task": "gender",
+    "architecture": "resnet18",
+    "age_mode": "direct",
+    "dataset_config": "configs\\utkface.yaml",
+    "checkpoint_directory": "models\\checkpoints\\age_gender_sprint13",
+    "metrics_directory": "reports\\metrics\\age_gender_sprint13",
+    "figures_directory": "reports\\figures\\age_gender_sprint13",
+    "seed": 42,
+    "image_size": 96,
+    "batch_size": 64,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "frozen_epochs": 1,
+    "fine_tune_epochs": 1,
+    "patience": 2,
+    "balanced_age_sampling": true,
+    "robust_augmentation": true
+  },
+  "training_duration_seconds": 1220.589146499522,
+  "best_validation_epoch": 2,
+  "best_validation_metric": 0.8455696202531645,
+  "calibration": {
+    "temperature": 1.3078473806381226,
+    "uncertainty_threshold": 0.6300000000000001
+  },
+  "test_metrics": {
+    "accuracy": 0.8539165237278444,
+    "f1": 0.8368975422917332,
+    "roc_auc": 0.9354769915884846
+  },
+  "test_subgroups": {
+    "children_0_12": {
+      "samples": 515,
+      "accuracy": 0.6699029126213593,
+      "f1": 0.657258064516129,
+      "roc_auc": 0.7563030303030303
+    },
+    "teenagers_13_19": {
+      "samples": 167,
+      "accuracy": 0.8922155688622755,
+      "f1": 0.896551724137931,
+      "roc_auc": 0.9414141414141415
+    },
+    "adults_20_plus": {
+      "samples": 2816,
+      "accuracy": 0.8852982954545454,
+      "f1": 0.8688591149005278,
+      "roc_auc": 0.9534856120362255
+    }
+  },
+  "synthetic_eye_occlusion_test_metrics": {
+    "accuracy": 0.8253287592910235,
+    "f1": 0.824071408004607,
+    "roc_auc": 0.9150983046916383
+  },
+  "synthetic_occlusion_note": "Auxiliary deterministic robustness view; not a naturally labelled sunglasses subset and not used for selection.",
+  "checkpoint": "models\\checkpoints\\age_gender_sprint13\\sprint13_gender_resnet18_best.pt"
+}

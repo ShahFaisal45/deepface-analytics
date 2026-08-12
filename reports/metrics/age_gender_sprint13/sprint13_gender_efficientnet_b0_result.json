@@ -1,0 +1,64 @@
+{
+  "experiment": "sprint13_gender_efficientnet_b0",
+  "config": {
+    "experiment_name": "sprint13_gender_efficientnet_b0",
+    "task": "gender",
+    "architecture": "efficientnet_b0",
+    "age_mode": "direct",
+    "dataset_config": "configs\\utkface.yaml",
+    "checkpoint_directory": "models\\checkpoints\\age_gender_sprint13",
+    "metrics_directory": "reports\\metrics\\age_gender_sprint13",
+    "figures_directory": "reports\\figures\\age_gender_sprint13",
+    "seed": 42,
+    "image_size": 96,
+    "batch_size": 48,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "frozen_epochs": 1,
+    "fine_tune_epochs": 1,
+    "patience": 2,
+    "balanced_age_sampling": true,
+    "robust_augmentation": true
+  },
+  "training_duration_seconds": 1445.6776466006413,
+  "best_validation_epoch": 2,
+  "best_validation_metric": 0.7913294797687861,
+  "calibration": {
+    "temperature": 0.8640287518501282,
+    "uncertainty_threshold": 0.7300000000000002
+  },
+  "test_metrics": {
+    "accuracy": 0.7875929102344197,
+    "f1": 0.7836972343522561,
+    "roc_auc": 0.8722993932059906
+  },
+  "test_subgroups": {
+    "children_0_12": {
+      "samples": 515,
+      "accuracy": 0.6640776699029126,
+      "f1": 0.6905187835420393,
+      "roc_auc": 0.7212878787878788
+    },
+    "teenagers_13_19": {
+      "samples": 167,
+      "accuracy": 0.7964071856287425,
+      "f1": 0.8229166666666666,
+      "roc_auc": 0.8888888888888888
+    },
+    "adults_20_plus": {
+      "samples": 2816,
+      "accuracy": 0.8096590909090909,
+      "f1": 0.8002980625931445,
+      "roc_auc": 0.8918970323303145
+    }
+  },
+  "synthetic_eye_occlusion_test_metrics": {
+    "accuracy": 0.7518582046883934,
+    "f1": 0.7572706935123042,
+    "roc_auc": 0.847675146538968
+  },
+  "synthetic_occlusion_note": "Auxiliary deterministic robustness view; not a naturally labelled sunglasses subset and not used for selection.",
+  "checkpoint": "models\\checkpoints\\age_gender_sprint13\\sprint13_gender_efficientnet_b0_best.pt"
+}

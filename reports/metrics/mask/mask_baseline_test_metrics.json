@@ -1,0 +1,62 @@
+{
+  "accuracy": 0.9098436062557498,
+  "precision": 0.9217221135029354,
+  "recall": 0.8903591682419659,
+  "f1": 0.9057692307692308,
+  "balanced_accuracy": 0.909337290214173,
+  "roc_auc": 0.968910705937354,
+  "confusion_matrix": [
+    [
+      518,
+      40
+    ],
+    [
+      58,
+      471
+    ]
+  ],
+  "normalized_confusion_matrix": [
+    [
+      0.9283154121863799,
+      0.07168458781362007
+    ],
+    [
+      0.10964083175803403,
+      0.8903591682419659
+    ]
+  ],
+  "classification_report": {
+    "without_mask": {
+      "precision": 0.8993055555555556,
+      "recall": 0.9283154121863799,
+      "f1-score": 0.9135802469135802,
+      "support": 558.0
+    },
+    "with_mask": {
+      "precision": 0.9217221135029354,
+      "recall": 0.8903591682419659,
+      "f1-score": 0.9057692307692308,
+      "support": 529.0
+    },
+    "accuracy": 0.9098436062557498,
+    "macro avg": {
+      "precision": 0.9105138345292455,
+      "recall": 0.909337290214173,
+      "f1-score": 0.9096747388414055,
+      "support": 1087.0
+    },
+    "weighted avg": {
+      "precision": 0.9102148096072243,
+      "recall": 0.9098436062557498,
+      "f1-score": 0.9097789336289797,
+      "support": 1087.0
+    }
+  },
+  "experiment_name": "mask_baseline",
+  "architecture": "baseline",
+  "best_validation_f1": 0.9271523178807947,
+  "best_validation_epoch": 7,
+  "training_duration_seconds": 1046.0279259001836,
+  "total_wall_seconds": 1058.235692099668,
+  "device": "cpu"
+}

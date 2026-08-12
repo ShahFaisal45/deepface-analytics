@@ -1,0 +1,25 @@
+archive_directory: data/raw
+extraction_directory: data/raw/face_mask
+processed_directory: data/processed/mask
+figures_directory: reports/figures/mask
+summary_path: reports/mask_dataset_summary.md
+seed: 42
+validation_fraction: 0.15
+test_fraction: 0.15
+image_size: 96
+normalization:
+  mean: [0.485, 0.456, 0.406]
+  standard_deviation: [0.229, 0.224, 0.225]
+augmentation:
+  enabled: true
+  horizontal_flip_probability: 0.5
+  rotation_degrees: 10
+  translation_fraction: 0.08
+  color_jitter: 0.12
+dataloader:
+  batch_size: 64
+  num_workers: 0
+  pin_memory: false
+  persistent_workers: false
+  prefetch_factor: null
+

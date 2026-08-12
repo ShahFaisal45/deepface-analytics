@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deepface-analytics"
+version = "0.1.0"
+description = "Multi-task facial attribute recognition research platform"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = {text = "MIT"}
+authors = [{name = "DeepFace Analytics Team"}]
+dependencies = [
+  "numpy>=1.26,<2",
+  "pandas>=2.2,<3",
+  "pydantic>=2.8,<3",
+  "pydantic-settings>=2.4,<3",
+  "PyYAML>=6.0,<7",
+  "Pillow>=10.2,<10.3",
+  "torch>=2.2,<2.3",
+  "torchvision>=0.17,<0.18",
+  "scikit-learn>=1.5,<2",
+  "matplotlib>=3.9,<4",
+  "seaborn>=0.13,<1",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.37,<2", "opencv-python-headless>=4.10,<5"]
+vision = ["facenet-pytorch>=2.6,<3"]
+tracking = ["mlflow>=2.15,<4", "optuna>=3.6,<5"]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=5,<7",
+  "ruff>=0.6,<1",
+  "mypy>=1.11,<2",
+  "pre-commit>=3.8,<5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deepface_analytics"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --cov=deepface_analytics --cov-report=term-missing"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["deepface_analytics"]

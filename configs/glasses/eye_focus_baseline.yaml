@@ -1,0 +1,17 @@
+experiment_name: glasses_eye_focus_baseline
+architecture: baseline
+dataset_config: configs/celeba_glasses_eye_focus.yaml
+checkpoint_directory: models/checkpoints/glasses_improved
+metrics_directory: reports/metrics/glasses_improved
+figures_directory: reports/figures/glasses_improved
+seed: 42
+image_size: 64
+batch_size: 128
+dropout: 0.35
+learning_rate: 0.001
+fine_tune_learning_rate: 0.0001
+weight_decay: 0.0001
+epochs: 8
+frozen_epochs: 0
+fine_tune_epochs: 0
+patience: 3

@@ -1,0 +1,27 @@
+project:
+  name: deepface_analytics
+  seed: 42
+  image_size: 224
+
+data:
+  csv_file: data/processed/faces.csv
+  image_directory: data/processed/images
+  train_split: train
+  validation_split: val
+  test_split: test
+
+model:
+  architecture: resnet18
+  pretrained: true
+  dropout: 0.3
+  age_bins: 101
+
+training:
+  epochs: 30
+  batch_size: 32
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  patience: 7
+  num_workers: 0
+  output_directory: models/checkpoints
+

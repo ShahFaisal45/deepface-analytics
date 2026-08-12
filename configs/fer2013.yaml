@@ -1,0 +1,28 @@
+archive_path: data/raw/fer2013.zip
+extraction_directory: data/raw/fer2013
+processed_directory: data/processed/fer2013
+figures_directory: reports/figures/fer2013
+summary_path: reports/fer2013_dataset_summary.md
+
+image_size: 48
+validation_fraction: 0.10
+random_seed: 42
+
+normalization:
+  enabled: true
+  mean: 0.507743
+  standard_deviation: 0.255009
+
+augmentation:
+  enabled: true
+  horizontal_flip_probability: 0.50
+  rotation_degrees: 10
+  translation_fraction: 0.08
+  scale_min: 0.90
+  scale_max: 1.10
+  random_erasing_probability: 0.10
+
+dataloader:
+  batch_size: 64
+  num_workers: 0
+  pin_memory: false

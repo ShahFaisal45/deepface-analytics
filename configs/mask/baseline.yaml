@@ -1,0 +1,21 @@
+experiment_name: mask_baseline
+architecture: baseline
+dataset_config: configs/mask.yaml
+checkpoint_directory: models/checkpoints/mask
+metrics_directory: reports/metrics/mask
+figures_directory: reports/figures/mask
+seed: 42
+image_size: 64
+batch_size: 128
+dropout: 0.30
+optimizer: adamw
+learning_rate: 0.001
+fine_tune_learning_rate: 0.0001
+weight_decay: 0.0001
+epochs: 8
+frozen_epochs: 0
+fine_tune_epochs: 0
+scheduler: cosine
+patience: 3
+imbalance_threshold: 1.5
+

@@ -1,0 +1,92 @@
+{
+  "experiment": "baseline_augmentation",
+  "config": {
+    "experiment_name": "baseline_augmentation",
+    "architecture": "baseline",
+    "processed_directory": "data\\processed\\fer2013",
+    "checkpoint_directory": "models\\checkpoints\\emotion",
+    "metrics_directory": "reports\\metrics\\emotion",
+    "figures_directory": "reports\\figures\\emotion",
+    "seed": 42,
+    "image_size": 48,
+    "channels": 1,
+    "augmentation": true,
+    "batch_size": 128,
+    "num_workers": 0,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 4,
+    "frozen_epochs": 0,
+    "fine_tune_epochs": 0,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 903.417317500338,
+  "best_epoch": 4,
+  "best_validation_macro_f1": 0.34834957989707505,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "full",
+      "train": {
+        "loss": 1.976328189637926,
+        "accuracy": 0.20711275209864502,
+        "macro_f1": 0.1836570665153394
+      },
+      "validation": {
+        "loss": 1.8182442096563487,
+        "accuracy": 0.3526745240253853,
+        "macro_f1": 0.2698850134124537
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "full",
+      "train": {
+        "loss": 1.7866525491078695,
+        "accuracy": 0.2921731861088857,
+        "macro_f1": 0.24401906349998634
+      },
+      "validation": {
+        "loss": 1.672988772392273,
+        "accuracy": 0.4070716228467815,
+        "macro_f1": 0.31159396110580356
+      },
+      "learning_rate": 0.0008535533905932737
+    },
+    {
+      "epoch": 3,
+      "stage": "full",
+      "train": {
+        "loss": 1.7196239434348213,
+        "accuracy": 0.3168692744435543,
+        "macro_f1": 0.2748188536583541
+      },
+      "validation": {
+        "loss": 1.6177121630081763,
+        "accuracy": 0.3931701420368691,
+        "macro_f1": 0.34366223480302077
+      },
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 4,
+      "stage": "full",
+      "train": {
+        "loss": 1.6855019723044502,
+        "accuracy": 0.3118534257549897,
+        "macro_f1": 0.27743350345898166
+      },
+      "validation": {
+        "loss": 1.579270615027501,
+        "accuracy": 0.41372015714717436,
+        "macro_f1": 0.34834957989707505
+      },
+      "learning_rate": 0.00014644660940672628
+    }
+  ]
+}

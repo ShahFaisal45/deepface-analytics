@@ -1,0 +1,92 @@
+{
+  "experiment": "baseline_no_augmentation",
+  "config": {
+    "experiment_name": "baseline_no_augmentation",
+    "architecture": "baseline",
+    "processed_directory": "data\\processed\\fer2013",
+    "checkpoint_directory": "models\\checkpoints\\emotion",
+    "metrics_directory": "reports\\metrics\\emotion",
+    "figures_directory": "reports\\figures\\emotion",
+    "seed": 42,
+    "image_size": 48,
+    "channels": 1,
+    "augmentation": false,
+    "batch_size": 128,
+    "num_workers": 0,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 4,
+    "frozen_epochs": 0,
+    "fine_tune_epochs": 0,
+    "scheduler": "cosine",
+    "patience": 2
+  },
+  "duration_seconds": 779.8371569998562,
+  "best_epoch": 4,
+  "best_validation_macro_f1": 0.40426817242467317,
+  "history": [
+    {
+      "epoch": 1,
+      "stage": "full",
+      "train": {
+        "loss": 1.9151848713556925,
+        "accuracy": 0.2615207774565467,
+        "macro_f1": 0.22844917276060378
+      },
+      "validation": {
+        "loss": 1.6994910423572247,
+        "accuracy": 0.34844363856149896,
+        "macro_f1": 0.3015706360984995
+      },
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "stage": "full",
+      "train": {
+        "loss": 1.6180101871490478,
+        "accuracy": 0.3528858546100526,
+        "macro_f1": 0.3096721377513864
+      },
+      "validation": {
+        "loss": 1.5160219210844774,
+        "accuracy": 0.4342701722574796,
+        "macro_f1": 0.36622570111693636
+      },
+      "learning_rate": 0.0008535533905932737
+    },
+    {
+      "epoch": 3,
+      "stage": "full",
+      "train": {
+        "loss": 1.4965921963585747,
+        "accuracy": 0.40401964540736357,
+        "macro_f1": 0.3522140681789506
+      },
+      "validation": {
+        "loss": 1.4503297393138592,
+        "accuracy": 0.4445451798126322,
+        "macro_f1": 0.38494464305870074
+      },
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 4,
+      "stage": "full",
+      "train": {
+        "loss": 1.3974003426233927,
+        "accuracy": 0.4373193075342227,
+        "macro_f1": 0.3867797255488205
+      },
+      "validation": {
+        "loss": 1.4054256081581116,
+        "accuracy": 0.47476579026896343,
+        "macro_f1": 0.40426817242467317
+      },
+      "learning_rate": 0.00014644660940672628
+    }
+  ]
+}

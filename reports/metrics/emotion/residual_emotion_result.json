@@ -1,0 +1,16 @@
+{
+  "experiment": "residual_emotion",
+  "architecture": "residual",
+  "best_validation_epoch": 2,
+  "best_validation_macro_f1": 0.22100034566892232,
+  "training_duration_seconds": 2200.3543736999854,
+  "evaluation_duration_seconds": 46.03857680037618,
+  "test_metrics": {
+    "accuracy": 0.26259541984732826,
+    "balanced_accuracy": 0.30687188439008206,
+    "macro_precision": 0.27690684663938264,
+    "macro_recall": 0.30687188439008206,
+    "macro_f1": 0.23237140268070328,
+    "weighted_f1": 0.26972823116256534
+  }
+}
